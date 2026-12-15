@@ -76,7 +76,7 @@ dependencyManagement {
 }
 
 group = "com.icthh.xm.tmf.ms.resourcepool"
-version = "5.1.0"
+version = "5.1.1"
 
 description = ""
 
@@ -340,6 +340,7 @@ dependencies {
     // XM commons
     implementation "com.icthh.xm.commons:xm-commons-i18n:${xm_commons_version}"
     implementation "com.icthh.xm.commons:xm-commons-logging-web:${xm_commons_version}"
+    implementation "com.icthh.xm.commons:xm-commons-tenant-endpoint:${xm_commons_version}"
     implementation "com.icthh.xm.commons:xm-commons-logging-configurable:${xm_commons_version}"
     implementation "com.icthh.xm.commons:xm-commons-logging-trace:${xm_commons_version}"
     implementation "com.icthh.xm.commons:xm-commons-security:${xm_commons_version}"
